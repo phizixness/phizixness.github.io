@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entering the Quantum World — Phizixness Worlds</title>
+<meta name="description" content="A full-screen movie trial: enter the Quantum World, meet Thomas Young, and play with the double slit. Phizixness — from quarks to quasars.">
+<link rel="canonical" href="https://phizixness.github.io/world-quantum-movie.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/replica.css">
+</head>
+<body class="movie-body">
+<div class="movie-stage" id="movieStage">
+  <canvas class="movie-bg" id="movieBg" aria-hidden="true"></canvas>
+  <div class="movie-vignette" aria-hidden="true"></div>
+
+  <div class="movie-progress" aria-hidden="true"><i id="movieProgressFill"></i></div>
+  <button class="movie-exit" id="movieExit" type="button" aria-label="Leave the Quantum World">✕ <span>Leave world</span></button>
+  <div class="movie-rotate" id="movieRotate">↻ Rotate your phone for the full movie — or keep going, it still works.</div>
+
+  <!-- PORTAL / ENTRY -->
+  <section class="movie-portal" id="moviePortal">
+    <div class="movie-portal-ring" aria-hidden="true"></div>
+    <img class="movie-portal-phi" src="images/logo-phi.svg" alt="">
+    <p class="movie-kicker">Phizixness Worlds · Trial</p>
+    <h1>Entering the<br><em>Quantum World</em></h1>
+    <p class="movie-portal-sub">No website. No menu. Just a door.<br>On the other side, reality behaves… strangely.</p>
+    <button class="movie-enter" id="movieEnter" type="button">Enter the world →</button>
+    <p class="movie-portal-note">Best in landscape · sound off, wonder on · ~4 minutes</p>
+  </section>
+
+  <canvas class="movie-speed" id="movieSpeed" aria-hidden="true"></canvas>
+  <div class="movie-flash" id="movieFlash" aria-hidden="true"></div>
+
+  <!-- SCENES -->
+  <main class="movie-scenes" id="movieScenes" hidden>
+
+    <section class="movie-scene" data-scene>
+      <p class="movie-kicker">Scene 1 · Hello</p>
+      <h2>Hello. You are<br>not in Dhaka anymore.</h2>
+      <p class="movie-lede">Well — your body is. But your attention just crossed into the smallest layer of reality: the world of electrons, photons and atoms.</p>
+      <p><strong>Quantum mechanics</strong> is the rulebook down here. Up in our everyday world, a rickshaw is here <em>or</em> there. Down here, a particle can be in a blend of possibilities — until something looks at it.</p>
+      <p class="movie-aside">It sounds like magic. It is actually the most tested, most accurate science humans have ever made. Your phone, solar panels, LEDs — all running on this weirdness.</p>
+    </section>
+
+    <section class="movie-scene" data-scene>
+      <p class="movie-kicker">Scene 2 · Warning: messy</p>
+      <h2>First, forget<br>“common sense”.</h2>
+      <p class="movie-lede">Quantum things teleport between possibilities, exist in two states at once, and change behaviour when watched. Try to catch one:</p>
+      <div class="movie-catch" id="movieCatch" aria-label="Tap the particle">
+        <button class="movie-particle" id="movieParticle" type="button" aria-label="Catch the particle">●</button>
+        <span class="movie-catch-count" id="movieCatchCount">Caught: 0</span>
+      </div>
+      <div class="movie-memes">
+        <div class="movie-meme"><span>🐱📦</span><p><strong>Schrödinger's cat:</strong> alive <em>and</em> dead in the maths, until the box opens. The cat has filed a complaint.</p></div>
+        <div class="movie-meme"><span>👀</span><p><strong>Particles:</strong> “Act normal, someone is watching.” — and they literally do.</p></div>
+        <div class="movie-meme"><span>🎲</span><p><strong>Einstein:</strong> “God does not play dice.” <strong>Universe:</strong> “Watch me.”</p></div>
+      </div>
+    </section>
+
+    <section class="movie-scene" data-scene>
+      <p class="movie-kicker">Scene 3 · The big idea</p>
+      <h2>Wave… or particle?<br><em>Yes.</em></h2>
+      <p class="movie-lede">Light arrives like tiny bullets — photons, one click at a time. But it travels like a wave, spreading and interfering like ripples on a pond in Barishal.</p>
+      <div class="movie-duality" aria-hidden="true">
+        <div class="movie-duality-wave"></div>
+        <div class="movie-duality-dots"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p>This is <strong>wave–particle duality</strong>: not wave <em>or</em> particle, but something deeper that shows us one face or the other depending on how we ask.</p>
+      <p class="movie-aside">So… how do we ask? We build an experiment so simple a school lab can do it — and so strange it broke physics. Twice.</p>
+    </section>
+
+    <section class="movie-scene movie-scene-lab-intro" data-scene>
+      <p class="movie-kicker">Scene 4 · London, 1801</p>
+      <h2>Enter the lab of<br>Thomas Young.</h2>
+      <p class="movie-lede">A doctor, a linguist, a man who read hieroglyphs for fun. Young lets sunlight through a pinhole, then through <strong>two thin slits</strong>, onto a screen.</p>
+      <p>If light were only particles, expect two bright stripes — one behind each slit. Simple. Obvious. Case closed.</p>
+      <p class="movie-aside">Instead he saw many stripes: bright, dark, bright, dark. Like two ripples crossing on water. Light was waving. Newton fans were <em>furious</em>.</p>
+      <p>Two centuries later we repeated it with single photons… and it got weirder. Your turn in the lab. 🥼</p>
+    </section>
+
+    <section class="movie-scene movie-scene-lab" data-scene>
+      <p class="movie-kicker">Scene 5 · Young's lab — you are the experimenter</p>
+      <h2 class="movie-lab-title">What is happening?</h2>
+      <div class="movie-lab">
+        <canvas id="movieLabCanvas" width="960" height="420" aria-label="Double slit experiment animation"></canvas>
+        <div class="movie-lab-controls">
+          <label>Slit separation <input type="range" id="labSep" min="24" max="90" value="52"></label>
+          <label>Slit width <input type="range" id="labWidth" min="4" max="22" value="10"></label>
+          <label>Wavelength <input type="range" id="labWave" min="380" max="700" value="550"><span id="labWaveVal">550 nm</span></label>
+          <div class="movie-lab-toggles">
+            <button type="button" id="labMode" aria-pressed="false">Mode: Wave</button>
+            <button type="button" id="labWatch" aria-pressed="false">👀 Detector: off</button>
+            <button type="button" id="labClear">Clear screen</button>
+          </div>
+          <p class="movie-lab-note" id="labNote">Two slits, one wave: bright where ripples agree, dark where they cancel. Drag the sliders — closer slits, wider stripes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="movie-scene" data-scene>
+      <p class="movie-kicker">Scene 6 · Why?</p>
+      <h2>Each photon<br>interferes with itself.</h2>
+      <p class="movie-lede">Send photons one by one and the stripes still build up, dot by dot. So each photon travels as a <strong>wave of possibilities</strong> through <em>both</em> slits, and lands where that wave is strong.</p>
+      <p>Bright stripe = possibilities added up. Dark stripe = possibilities cancelled. The photon isn't confused — our categories are just too small for it.</p>
+      <p>And if a detector watches which slit it took? The wave of possibilities collapses to one path, and the stripes vanish. <strong>Asking a different question gives a different reality.</strong></p>
+      <div class="movie-end">
+        <p class="movie-end-title">To be continued…</p>
+        <p>Next in the Quantum World: <strong>Uncertainty</strong> — why nature herself refuses to tell us everything at once.</p>
+        <div class="movie-end-btns">
+          <button type="button" id="movieReplay">↺ Replay</button>
+          <a href="world-quantum.html">Continue to the Quantum trail →</a>
+          <a href="index.html">Back to Phizixness</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="movie-nav" id="movieNav" hidden aria-label="Movie navigation">
+    <button type="button" id="movieBack">← Back</button>
+    <div class="movie-dots" id="movieDots" aria-hidden="true"></div>
+    <button type="button" id="movieNext" class="movie-next">Next →</button>
+  </nav>
+</div>
+<script src="js/world-movie.js"></script>
+</body></html>

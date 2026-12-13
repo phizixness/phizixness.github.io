@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script>(function(){try{var t=localStorage.getItem('phizixness-theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quantum World — Phizixness Worlds</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Phizixness, founded by Istiak Ahmed Erik, is a science magazine for Bangladeshi students — physics, engineering, mathematics and astronomy explained intuitively, not memorised for exams. From quarks to quasars.">
+<meta name="author" content="Istiak Ahmed Erik">
+<meta property="og:site_name" content="Phizixness">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Physics — Phizixness">
+<meta property="og:description" content="Phizixness, founded by Istiak Ahmed Erik, is a science magazine for Bangladeshi students — physics, engineering, mathematics and astronomy explained intuitively, not memorised for exams. From quarks to quasars.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Phizixness","slogan":"From quarks to quasars","founder":{"@type":"Person","name":"Istiak Ahmed Erik"},"description":"Phizixness, founded by Istiak Ahmed Erik, is a science magazine for Bangladeshi students — physics, engineering, mathematics and astronomy explained intuitively, not memorised for exams. From quarks to quasars."}</script>
+<link rel="canonical" href="https://phizixness.github.io/world-quantum.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<link rel="stylesheet" href="css/replica.css"></head>
+<body class="world-page">
+<header class="site-header">
+  <button class="icon-btn menu-btn" aria-label="Menu">☰</button>
+  <a class="brand" href="index.html">Phizixness <span class="bangla">বাংলা</span></a>
+  <nav class="main-nav"><a href="index.html">Home</a><a href="physics.html">Physics</a><a href="engineering.html">Engineering</a><a href="mathematics.html">Mathematics</a><a href="astronomy.html">Astronomy</a><a href="about.html">Info</a></nav>
+  <div class="header-actions">
+    <button class="icon-btn theme-btn" aria-label="Switch to dark mode" aria-pressed="false"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.2A8.5 8.5 0 1 1 10.8 4a7 7 0 0 0 9.2 9.2Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+    <button class="icon-btn search-btn" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+    
+  </div>
+</header>
+<div class="search-bar"><input type="search" placeholder="Search for..." aria-label="Search"><button class="icon-btn search-close" aria-label="Close search">×</button></div>
+<nav class="mobile-menu"><div class="menu-col"><div class="group">Physics</div><div class="sub"><a href="physics.html?sub=particle-physics">Particle Physics</a><a href="physics.html?sub=quantum-mechanics">Quantum Mechanics</a><a href="physics.html?sub=cosmology-astrophysics">Cosmology & Astrophysics</a><a href="physics.html?sub=theoretical-physics">Theoretical Physics</a><a href="physics.html?sub=analytical-mechanics">Analytical Mechanics</a><a href="physics.html?sub=classical-mechanics">Classical Mechanics</a><a href="physics.html?sub=relativity">Relativity</a><a href="physics.html?sub=electromagnetism">Electromagnetism</a></div></div><div class="menu-col"><div class="group">Engineering</div><div class="sub"><a href="engineering.html?sub=electrical-engineering">Electrical Engineering</a><a href="engineering.html?sub=computer-engineering">Computer Engineering</a><a href="engineering.html?sub=aviation-aerospace">Aviation & Aerospace</a></div></div><div class="menu-col"><div class="group">Mathematics</div><div class="sub"><a href="mathematics.html?sub=calculus-analysis">Calculus & Analysis</a><a href="mathematics.html?sub=linear-algebra">Linear Algebra</a><a href="mathematics.html?sub=probability-statistics">Probability & Statistics</a><a href="mathematics.html?sub=differential-equations">Differential Equations</a><a href="mathematics.html?sub=geometry">Geometry</a><a href="mathematics.html?sub=number-theory">Number Theory</a><a href="mathematics.html?sub=discrete-mathematics">Discrete Mathematics</a></div></div><div class="menu-col"><div class="group">Astronomy</div><div class="sub"><a href="astronomy.html?sub=astrophysics">Astrophysics</a><a href="astronomy.html?sub=cosmology">Cosmology</a><a href="astronomy.html?sub=planetary-science">Planetary Science</a><a href="astronomy.html?sub=constellations-mythology">Constellations & Mythology</a><a href="astronomy.html?sub=deep-sky-objects">Deep-Sky Objects</a></div></div><div class="menu-col"><div class="group">Info</div><div class="sub"><a href="authors.html">Authors</a><a href="about.html">Our Mission</a><a href="contact.html">Contact</a></div></div></nav>
+<div class="world-portal" id="worldPortal" role="dialog" aria-label="Entering the Quantum World">
+  <canvas class="world-portal-canvas" id="portalCanvas" aria-hidden="true"></canvas>
+  <div class="world-portal-in">
+    <img class="world-portal-phi" src="images/logo-phi.svg" alt="">
+    <p class="world-portal-kicker">Phizixness Worlds</p>
+    <h2>Entering the<br><em>Quantum World</em></h2>
+    <p class="world-portal-sub">Reality gets small, strange, and beautiful. Leave certainty at the door.</p>
+    <button class="world-enter-btn" id="worldEnter">Enter the world →</button>
+  </div>
+</div>
+
+<div class="world-progress" aria-label="Quantum World progress">
+  <span class="world-progress-label">Quantum World</span>
+  <div class="world-progress-track"><i id="worldProgressFill"></i></div>
+  <span class="world-progress-pct" id="worldProgressPct">0%</span>
+</div>
+
+<main class="world">
+  <canvas class="world-stars" id="worldStars" aria-hidden="true"></canvas>
+  <section class="world-hero wrap">
+    <nav class="crumbs"><a href="index.html">Home</a><span>/</span><span>Worlds</span><span>/</span><span>Quantum</span></nav>
+    <p class="world-kicker">World 01 · Physics</p>
+    <h1>The Quantum<br><em>World</em></h1>
+    <p class="world-stand">Not a course. A place. Wander the trail — read a little, play a little, and watch reality dissolve into probability.</p>
+    <svg class="world-wave" viewBox="0 0 600 60" aria-hidden="true" preserveAspectRatio="none"><path d="M0 30 Q 37 2, 75 30 T 150 30 T 225 30 T 300 30 T 375 30 T 450 30 T 525 30 T 600 30"/></svg>
+    <div class="world-hero-meta"><span>8 stops</span><span class="dot-sep"></span><span>≈ 25 minutes</span><span class="dot-sep"></span><button class="world-reset" id="worldReset" type="button">Reset progress</button></div>
+  </section>
+
+  <section class="world-trail wrap" id="worldTrail" aria-label="Quantum World trail">
+    <div class="world-path" aria-hidden="true"><i id="worldPathFill"></i></div>
+
+    <article class="world-node" data-node="0">
+      <div class="world-orb"><span>1</span></div>
+      <div class="world-card">
+        <span class="world-tag">Read</span>
+        <h3>Introduction to Quantum Mechanics</h3>
+        <p>The door is open. Why the small world refuses to behave like the big one.</p>
+        <div class="world-actions"><a class="world-btn" href="everything-about-photons.html">Read article</a><button class="world-btn ghost" data-complete="0">Mark as read ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node" data-node="1">
+      <div class="world-orb"><span>2</span></div>
+      <div class="world-card">
+        <span class="world-tag play">Play</span>
+        <h3>The Double Slit</h3>
+        <p>One particle, two doors. Watch it interfere with itself — until you look.</p>
+        <canvas class="world-slit" id="slitCanvas" width="520" height="150" aria-label="Double slit pattern"></canvas>
+        <div class="world-toggle" role="group" aria-label="Wave or particle">
+          <button class="active" data-slit="wave" type="button">Nobody watches</button>
+          <button data-slit="particle" type="button">We watch 👀</button>
+        </div>
+        <label class="world-slider-label">Slit separation <input type="range" id="slitSep" min="20" max="90" value="50"></label>
+        <p class="world-note" id="slitNote">Waves through both slits → stripes of possibility.</p>
+        <div class="world-actions"><button class="world-btn" data-complete="1">I explored this ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node" data-node="2">
+      <div class="world-orb"><span>3</span></div>
+      <div class="world-card">
+        <span class="world-tag">Read</span>
+        <h3>Everything to Know about Photons</h3>
+        <p>Light arrives like particles and travels like waves. Meet the messenger.</p>
+        <div class="world-actions"><a class="world-btn" href="everything-about-photons.html">Read article</a><button class="world-btn ghost" data-complete="2">Mark as read ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node" data-node="3">
+      <div class="world-orb"><span>4</span></div>
+      <div class="world-card">
+        <span class="world-tag play">Play</span>
+        <h3>The Uncertainty Toy</h3>
+        <p>Squeeze position, and momentum escapes. Nature keeps one secret always.</p>
+        <div class="world-unc">
+          <div><small>Position spread Δx</small><div class="world-bar"><i id="uncX"></i></div></div>
+          <div><small>Momentum spread Δp</small><div class="world-bar"><i id="uncP"></i></div></div>
+        </div>
+        <label class="world-slider-label">Pin down the position <input type="range" id="uncSlider" min="5" max="95" value="50"></label>
+        <p class="world-note">Δx · Δp ≥ ħ/2 — the product never shrinks below nature's limit.</p>
+        <div class="world-actions"><button class="world-btn" data-complete="3">I explored this ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node" data-node="4">
+      <div class="world-orb"><span>5</span></div>
+      <div class="world-card">
+        <span class="world-tag play">Wonder</span>
+        <h3>A Fact That Breaks Brains</h3>
+        <p>Tap the card. Then sit with it for a second.</p>
+        <button class="world-flip" id="factFlip" type="button" aria-label="Flip fact card">
+          <span class="world-flip-inner">
+            <span class="world-flip-front">φ<br><small>tap to reveal</small></span>
+            <span class="world-flip-back">Your body is mostly empty space. If atoms were stadium-sized, nuclei would be marbles — and you would pass through walls of "solid" matter that is almost entirely nothing, held apart by quantum rules.</span>
+          </span>
+        </button>
+        <div class="world-actions"><button class="world-btn" data-complete="4">Mind = blown ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node" data-node="5">
+      <div class="world-orb"><span>6</span></div>
+      <div class="world-card">
+        <span class="world-tag">Read</span>
+        <h3>The Higgs Field</h3>
+        <p>Why anything has mass at all — a field filling all of space, quietly resisting.</p>
+        <div class="world-actions"><a class="world-btn" href="higgs-field-higgs-boson.html">Read article</a><button class="world-btn ghost" data-complete="5">Mark as read ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node" data-node="6">
+      <div class="world-orb"><span>7</span></div>
+      <div class="world-card">
+        <span class="world-tag quiz">Quiz</span>
+        <h3>The Gatekeeper's Questions</h3>
+        <p>Three questions stand between you and the deep end.</p>
+        <div class="world-quiz" id="worldQuiz">
+          <div class="world-q" data-answer="1"><p><span>Q1</span> A photon's energy depends on its…</p>
+            <button type="button">Brightness</button><button type="button">Frequency</button><button type="button">Size</button></div>
+          <div class="world-q" data-answer="2"><p><span>Q2</span> Watching which slit a particle takes…</p>
+            <button type="button">Makes it faster</button><button type="button">Changes nothing</button><button type="button">Destroys the interference pattern</button></div>
+          <div class="world-q" data-answer="0"><p><span>Q3</span> The Higgs field gives particles…</p>
+            <button type="button">Mass</button><button type="button">Charge</button><button type="button">Spin</button></div>
+        </div>
+        <p class="world-note" id="quizNote">Answer all three correctly to open the gate.</p>
+        <div class="world-actions"><button class="world-btn" data-complete="6" id="quizComplete" disabled>Open the gate ✓</button></div>
+      </div>
+    </article>
+
+    <article class="world-node finale" data-node="7">
+      <div class="world-orb"><span>φ</span></div>
+      <div class="world-card">
+        <span class="world-tag finale-tag">Finale</span>
+        <h3>You Are Quantum Now</h3>
+        <p>You've seen waves become particles, certainty become probability, and emptiness become mass. The small world will never look solid again.</p>
+        <div class="world-actions"><button class="world-btn" data-complete="7" id="finaleBtn">Claim the world 🎉</button></div>
+        <div class="world-next">
+          <small>Next world</small>
+          <strong>🚀 Rocketry</strong>
+          <span>Coming soon — gravity, fire, and leaving home.</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<section class="contribute"><div class="contribute-row wrap"><div class="contribute-text"><h2>Cool Topic In Mind?</h2></div><a class="contribute-btn" href="contact.html"><span class="plus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span> Contribute</a></div></section>
+<footer class="footer footer-final footer-night-sky">
+  <div class="ff-grid wrap">
+    <div class="ff-brand">
+      <a class="brand" href="index.html"><img class="logo-full-final" src="images/logo-full.svg" alt="Phizixness"></a>
+      <p>From quarks to quasars.</p>
+    </div>
+    <nav class="ff-col"><h4>Read</h4><a href="physics.html">Physics</a><a href="engineering.html">Engineering</a><a href="mathematics.html">Mathematics</a><a href="astronomy.html">Astronomy</a></nav>
+    <nav class="ff-col"><h4>Magazine</h4><a href="about.html">Mission</a><a href="authors.html">Authors</a><a href="search.html">Search</a><a href="contact.html">Contribute</a></nav>
+    <div class="ff-col"><h4>Published from</h4><p>Dhaka, Bangladesh<br>23.8103° N, 90.4125° E</p></div>
+  </div>
+  <div class="ff-bottom wrap"><span>© <span class="year">2026</span> Phizixness</span><span>Developed by Istiak Ahmed Erik</span><a href="#">Back to top ↑</a></div>
+</footer>
+<button class="to-top" aria-label="Back to top">↑</button>
+<script src="js/replica.js"></script><script src="js/world.js"></script></body>
+</html>
