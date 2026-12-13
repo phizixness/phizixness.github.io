@@ -2,16 +2,16 @@
    Add a new article = add one entry to this index. */
 const PHIZIXNESS_INDEX = [
   {title:"Entire Cosmology Explained in Brief", category:"Cosmology", date:"12 Dec",
-   img:"images/cosmologyy.webp", url:"single-standard.html",
+   img:"https://istiakerik.github.io/phizixness/images/cosmologyy.webp", url:"entire-cosmology-explained.html",
    text:"cosmology universe big bang expansion dark matter dark energy astrophysics stars galaxies"},
   {title:"What is Higgs Field? Higgs Boson in Brief", category:"Particle Physics", date:"28 Nov",
-   img:"images/higgs.webp", url:"single-standard.html",
+   img:"https://istiakerik.github.io/phizixness/images/higgs.webp", url:"higgs-field-higgs-boson.html",
    text:"higgs field boson particle physics standard model mass quantum"},
   {title:"Bernoulli's Principle Explained: How Planes Fly", category:"Aviation", date:"15 Nov",
-   img:"images/Bernoulli.webp", url:"single-standard.html",
+   img:"https://istiakerik.github.io/phizixness/images/Bernoulli.webp", url:"bernoullis-principle-how-planes-fly.html",
    text:"bernoulli principle planes fly lift pressure fluid aviation engineering flight"},
   {title:"Answering FAQs on 'Photons'", category:"Quantum", date:"8 Jul",
-   img:"images/photon.webp", url:"single-standard.html",
+   img:"https://istiakerik.github.io/phizixness/images/photon.webp", url:"everything-about-photons.html",
    text:"photon light quantum mechanics wave particle duality energy"},
 ];
 function phizixnessSearch(q){

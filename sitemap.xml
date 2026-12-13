@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://phizixness.github.io/</loc></url>
   <url><loc>https://phizixness.github.io/about.html</loc></url>
   <url><loc>https://phizixness.github.io/authors.html</loc></url>
-  <url><loc>https://phizixness.github.io/category.html</loc></url>
+  <url><loc>https://phizixness.github.io/physics.html</loc></url>
+  <url><loc>https://phizixness.github.io/astronomy.html</loc></url>
+  <url><loc>https://phizixness.github.io/mathematics.html</loc></url>
+  <url><loc>https://phizixness.github.io/engineering.html</loc></url>
   <url><loc>https://phizixness.github.io/contact.html</loc></url>
-  <url><loc>https://phizixness.github.io/</loc></url>
-  <url><loc>https://phizixness.github.io/single-standard.html</loc></url>
+  <url><loc>https://phizixness.github.io/search.html</loc></url>
+  <url><loc>https://phizixness.github.io/entire-cosmology-explained.html</loc></url>
+  <url><loc>https://phizixness.github.io/higgs-field-higgs-boson.html</loc></url>
+  <url><loc>https://phizixness.github.io/bernoullis-principle-how-planes-fly.html</loc></url>
+  <url><loc>https://phizixness.github.io/everything-about-photons.html</loc></url>
 </urlset>
