@@ -658,3 +658,46 @@ html,body{overflow-x:hidden;width:100%}
 .cat-hero,.art-hero,.section,.contribute,.footer{width:100%}
 .cat-pills .pill{position:static}
 [hidden]{display:none!important}
+
+/* light / dark mode (2026-12-13) */
+.theme-btn{display:grid;place-items:center;padding:8px}
+.theme-btn svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;display:block}
+.theme-btn:hover{color:#ffb9e2}
+.theme-btn .icon-sun{display:none}
+html[data-theme="dark"] .theme-btn .icon-sun{display:block}
+html[data-theme="dark"] .theme-btn .icon-moon{display:none}
+.header-actions{gap:6px}
+body{transition:background-color .35s ease,color .35s ease}
+html[data-theme="dark"]{
+  --ink:#f2eaf2; --charcoal:#17121d; --paper:#0e0a13; --grey:#b3a6b8; --line:#2b2233;
+  color-scheme:dark;
+}
+html[data-theme="dark"] body{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] .card .thumb{background:#1d1626}
+html[data-theme="dark"] .prose p{color:#e6dbe8}
+html[data-theme="dark"] .key-idea p,
+html[data-theme="dark"] .tryit-head h3,
+html[data-theme="dark"] .tryit-reads strong,
+html[data-theme="dark"] .quiz-q>p,
+html[data-theme="dark"] .quiz-score{color:#f2eaf2}
+html[data-theme="dark"] .tryit-intro,
+html[data-theme="dark"] .quiz-why{color:#c4b5c9!important}
+html[data-theme="dark"] .quiz-opt{background:#1a1422;color:#f2eaf2}
+html[data-theme="dark"] .quiz-opt.correct{background:rgba(29,158,108,.18)}
+html[data-theme="dark"] .quiz-opt.wrong{background:rgba(214,58,78,.16)}
+html[data-theme="dark"] .lift-bar-wrap{background:rgba(255,255,255,.09)}
+html[data-theme="dark"] .sort-wrap select{background:#1a1422;color:#f2eaf2}
+html[data-theme="dark"] .refs,
+html[data-theme="dark"] .edit-history p{color:#ddd0e0}
+html[data-theme="dark"] .cat-empty p,
+html[data-theme="dark"] .comments-box p{color:#b3a6b8}
+html[data-theme="dark"] .empty-btn{background:#f2eaf2;color:#17121d}
+html[data-theme="dark"] .empty-btn:hover{background:var(--magenta);color:#fff}
+html[data-theme="dark"] .search-page-box input{background:#1a1422;color:#f2eaf2}
+html[data-theme="dark"] .search-count{color:#a99bb2}
+html[data-theme="dark"] .app-arrows button{background:#1a1422;color:#f2eaf2}
+html[data-theme="dark"] .app-dots button{border-color:#4a3a56}
+html[data-theme="dark"] .author-pill{background:#1a1422;color:#f2eaf2;border-color:rgba(255,255,255,.12)}
+html[data-theme="dark"] .authors-lede{color:#b3a6b8}
+html[data-theme="dark"] .pill-arrow{color:#7d6c88}
+html[data-theme="dark"] .footer-final{background:#0e0a13}

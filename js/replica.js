@@ -73,3 +73,20 @@ if(appSlides.length){
     }
   });
 })();
+
+// light / dark mode — head script sets data-theme before paint; toggle saves choice
+const themeBtn = document.querySelector('.theme-btn');
+if (themeBtn) {
+  const syncThemeBtn = () => {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  };
+  syncThemeBtn();
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('phizixness-theme', next); } catch (e) {}
+    syncThemeBtn();
+  });
+}
